@@ -1,0 +1,10 @@
+build/
+*.o
+*.a
+*.out
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+reports/*.xml
+topology_visualization.png
